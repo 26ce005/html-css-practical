@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Computer Engineering Department</title>
+
+    <style>
+
+        /* Basic CSS */
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f2f2;
+            color: black;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #12355b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #222;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        /* Main Section */
+
+        section {
+            padding: 30px;
+            margin: 20px;
+            background-color: white;
+        }
+
+        h2 {
+            color: #12355b;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        /* Cards using CSS Grid */
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #e8f1f8;
+            border: 1px solid #aaa;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #12355b;
+        }
+
+        /* Vision and Mission */
+
+        .vision {
+            background-color: #e8f1f8;
+            border-left: 5px solid #12355b;
+            padding: 20px;
+        }
+
+        .mission {
+            background-color: #e8f1f8;
+            border-left: 5px solid #12355b;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        /* Button */
+
+        .button {
+            display: inline-block;
+            background-color: #12355b;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .button:hover {
+            background-color: #555;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #12355b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Media Query for Tablet */
+
+        @media screen and (max-width: 900px) {
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        /* Media Query for Mobile */
+
+        @media screen and (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                margin: 10px;
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>Department of Computer Engineering</h1>
+
+        <p>CHARUSAT University</p>
+
+    </header>
+
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#faculty">Faculty</a>
+
+        <a href="#labs">Laboratories</a>
+
+        <a href="#placement">Placements</a>
+
+        <a href="#contact">Contact Us</a>
+
+    </nav>
+
+
+    <!-- Home -->
+
+    <section id="home">
+
+        <h2>Welcome</h2>
+
+        <p>
+            The Department of Computer Engineering at CHARUSAT provides
+            quality education with modern laboratories, experienced faculty,
+            industry collaborations and excellent placement opportunities.
+        </p>
+
+        <a href="#about" class="button">Learn More</a>
+
+    </section>
+
+
+    <!-- About -->
+
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            The Department of Computer Engineering provides quality education
+            and helps students develop technical and professional skills.
+        </p>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Modern Laboratories</h3>
+
+                <p>
+                    Our department has modern laboratories for practical
+                    learning.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Experienced Faculty</h3>
+
+                <p>
+                    Experienced teachers guide students in academics and
+                    projects.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Industry Collaboration</h3>
+
+                <p>
+                    Students get exposure to real-world industry technologies.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Placements</h3>
+
+                <p>
+                    Students get excellent placement opportunities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Vision -->
+
+    <section>
+
+        <div class="vision">
+
+            <h2>Vision</h2>
+
+            <p>
+                To become a center of excellence in Computer Engineering
+                through quality education, innovation and research.
+            </p>
+
+        </div>
+
+
+        <!-- Mission -->
+
+        <div class="mission">
+
+            <h2>Mission</h2>
+
+            <ul>
+
+                <li>Deliver quality education.</li>
+
+                <li>Promote research activities.</li>
+
+                <li>Develop ethical professionals.</li>
+
+                <li>Strengthen industry interaction.</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- Faculty -->
+
+    <section id="faculty">
+
+        <h2>Faculty</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Teaching Faculty</h3>
+
+                <p>
+                    Our faculty members provide academic guidance to students.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Research Faculty</h3>
+
+                <p>
+                    Faculty members encourage students to participate in
+                    research activities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Laboratories -->
+
+    <section id="labs">
+
+        <h2>Laboratories</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Computer Lab</h3>
+
+                <p>
+                    Modern computers are available for practical sessions.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Smart Classroom</h3>
+
+                <p>
+                    Smart classrooms provide interactive learning.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Programming Lab</h3>
+
+                <p>
+                    Students learn programming through practical work.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Project Lab</h3>
+
+                <p>
+                    Students work on innovative projects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Placements -->
+
+    <section id="placement">
+
+        <h2>Placements</h2>
+
+        <p>
+            The department provides excellent placement opportunities
+            to students.
+        </p>
+
+        <div class="card">
+
+            <h3>Campus Placement Drive</h3>
+
+            <p>
+                Students can participate in campus placement activities
+                conducted by companies.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Latest News -->
+
+    <section>
+
+        <h2>Latest News</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Admissions Open 2026</h3>
+
+                <p>
+                    Admissions are open for the academic year 2026.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>AI Workshop</h3>
+
+                <p>
+                    An Artificial Intelligence workshop is being organized.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Hackathon Registration</h3>
+
+                <p>
+                    Students can register for the upcoming hackathon.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Campus Placement Drive</h3>
+
+                <p>
+                    Campus placement activities are being conducted.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Chandubhai S Patel Institute Of Technology
+        </p>
+
+        <p>
+            CHARUSAT University
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Chandubhai S Patel Department of Computer Engineering |
+            CHARUSAT
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
